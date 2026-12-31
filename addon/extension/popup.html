@@ -1,0 +1,40 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div id="setup" hidden>
+    <h3>Pair with your phone</h3>
+    <label>Server URL <input id="server" type="url" placeholder="https://totp.example.com"></label>
+    <label>Name <input id="name" type="text"></label>
+    <button id="start">Show QR code</button>
+  </div>
+  <div id="pairing" hidden>
+    <p>Open the app, choose “Add browser” and scan:</p>
+    <div id="qr"></div>
+    <p id="pairing-status">Waiting for the app…</p>
+    <button id="cancel-pairing">Cancel</button>
+  </div>
+  <div id="confirm" hidden>
+    <p>Check that the app shows this code:</p>
+    <div class="big" id="sas"></div>
+    <button id="confirm-ok">It matches</button>
+    <button id="confirm-bad">It does not match</button>
+  </div>
+  <div id="ready" hidden>
+    <p>Domain: <b id="domain"></b></p>
+    <button id="request">Request code</button>
+    <button id="unpair" class="link">Remove pairing</button>
+  </div>
+  <div id="waiting" hidden>
+    <p>Approve on your phone by tapping this icon:</p>
+    <div class="big" id="emoji"></div>
+    <p id="wait-status"></p>
+  </div>
+  <div id="result" hidden>
+    <div class="big" id="code"></div>
+    <p id="account"></p>
+    <p id="copied"></p>
+    <button id="done">Close</button>
+  </div>
+  <p id="error" class="error"></p>
+  <script src="popup.js"></script>
+</body></html>

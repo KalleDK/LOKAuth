@@ -1,0 +1,8 @@
+body { width: 280px; font: 13px sans-serif; padding: 8px; }
+label { display: block; margin: 6px 0; }
+input { width: 100%; box-sizing: border-box; }
+button { margin: 4px 4px 0 0; }
+.big { font-size: 40px; text-align: center; margin: 8px 0; letter-spacing: 4px; }
+.error { color: #b00020; }
+.link { background: none; border: none; color: #06c; cursor: pointer; padding: 0; }
+#qr { text-align: center; } #qr svg, #qr img { width: 220px; height: 220px; }

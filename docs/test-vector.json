@@ -1,0 +1,23 @@
+{
+  "addon": {
+    "pub": "V5fXpcO18YVWdjBOh2BV1ClB9Jb8acfEnC7DPsyAtCc",
+    "priv": "MC4CAQAwBQYDK2VuBCIEIOBriZZMO4yN1t1GcVD7SUhK47V-C-sFfkDCrWV_6LRI"
+  },
+  "app": {
+    "pub": "zggafxw3_hJGbpxaeu237UgPdHI6RpKxQiWqz_R5iBk",
+    "priv": "MC4CAQAwBQYDK2VuBCIEIAgY1_ovyLjd-2UaG_49aUEU0fTNcMu7LQ4ufVdBbqlH"
+  },
+  "plaintext": {
+    "domain": "example.com",
+    "emoji": 7
+  },
+  "envelope": {
+    "id": "vector-id-0000000",
+    "t": "req",
+    "ts": 1798713645,
+    "epk": "x_qjbMgq7cfx_VdKFDuvBaoUpjdaym7JbqM9Gj-4Tm8",
+    "n": "ee4rUd4z-oJmS4C_",
+    "ct": "J52v1J-BEeZrhTQPWHWBC4fUBG5UEq7qsERqlx4SZ4VYhfOwiztBWQfPGVXTkyu6F0E"
+  },
+  "fingerprint": "996006"
+}
