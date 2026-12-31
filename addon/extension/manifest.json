@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "TOTP Chain",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Request TOTP codes from your phone, end-to-end encrypted.",
   "browser_specific_settings": { "gecko": { "id": "totp-chain@example.invalid", "strict_min_version": "130.0" } },
   "permissions": ["activeTab", "storage", "clipboardWrite", "https://*/*", "http://localhost/*"],
