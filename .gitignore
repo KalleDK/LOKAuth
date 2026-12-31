@@ -1,6 +1,5 @@
-node_modules/
-addon/extension/popup.js
-build/
-.gradle/
+.DS_Store
+.idea/
+.vscode/
 *.iml
-local.properties
+*.log

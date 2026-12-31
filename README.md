@@ -14,3 +14,7 @@ Request TOTP codes from your phone via a Firefox addon. The relay server cannot 
 4. Revoke a browser in the app under Browsers → Revoke.
 
 The addon pairing is one-time per installation. "Remove pairing" in the addon only forgets it locally; revoke in the app to invalidate it on the server.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
