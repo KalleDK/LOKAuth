@@ -43,6 +43,8 @@ jobs:
         with:
           go-version-file: server/go.mod
       - uses: oven-sh/setup-bun@v2
+      - run: go mod download
+        working-directory: server
       - name: Test and package
         working-directory: addon
         run: |
