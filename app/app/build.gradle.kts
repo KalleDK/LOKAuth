@@ -13,7 +13,7 @@ android {
         minSdk = 30
         targetSdk = 35
         versionCode = 1
-        versionName = (project.findProperty("versionNameOverride") as String?) ?: "0.2.0"
+        versionName = (project.findProperty("versionNameOverride") as String?) ?: "0.3.0"
     }
     buildFeatures { compose = true }
     compileOptions {
