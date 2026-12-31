@@ -1,3 +1,0 @@
-[test]
-# the end-to-end test compiles the Go server, which can take a while on a cold cache
-timeout = 60000
