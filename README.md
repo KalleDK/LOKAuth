@@ -3,7 +3,7 @@
 Request TOTP codes from your phone via a Firefox addon. The relay server cannot read codes.
 
 - `server/` – Go relay (in-memory, 2 min TTL) that sends FCM pushes. `go run . -addr :8080 -fcm-credentials service-account.json` (without credentials, pushes are only logged). Put it behind TLS; use `-trust-xff` behind a reverse proxy.
-- `addon/` – Firefox WebExtension (Firefox >= 130 for X25519). `npm install && npm run build`, then load `addon/extension/manifest.json` via `about:debugging`. Tests: `npm test` (includes an end-to-end run against the server).
+- `addon/` – Firefox WebExtension (Firefox >= 130 for X25519). `bun install && bun run build`, then load `addon/extension/manifest.json` via `about:debugging`. Tests: `bun test` (includes an end-to-end run against the server).
 - `app/` – Android app (Kotlin/Compose, minSdk 30). Put your Firebase `google-services.json` in `app/app/`, then `gradle :app:testDebugUnitTest :app:assembleDebug`. Not built in the dev environment this was written in; treat it as untested on device.
 - `docs/PROTOCOL.md` – pairing, encryption, API.
 

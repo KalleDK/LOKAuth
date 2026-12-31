@@ -42,17 +42,13 @@ jobs:
       - uses: actions/setup-go@v5
         with:
           go-version-file: server/go.mod
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: addon/package-lock.json
+      - uses: oven-sh/setup-bun@v2
       - name: Test and package
         working-directory: addon
         run: |
-          npm ci
-          npm run build
-          npm test
+          bun install --frozen-lockfile
+          bun run build
+          bun test
           jq --arg v "$VERSION" '.version = $v' extension/manifest.json > /tmp/manifest.json
           cp /tmp/manifest.json extension/manifest.json
           mkdir -p ../dist

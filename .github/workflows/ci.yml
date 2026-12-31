@@ -31,14 +31,10 @@ jobs:
       - uses: actions/setup-go@v5 # the end-to-end test builds and runs the server
         with:
           go-version-file: server/go.mod
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: addon/package-lock.json
-      - run: npm ci
-      - run: npm run build
-      - run: npm test
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: bun run build
+      - run: bun test
 
   app:
     runs-on: ubuntu-latest
